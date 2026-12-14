@@ -1,0 +1,23 @@
+sumo-web3d-1：
+	未优化版
+
+
+sumo-web3d-2：
+	优化移除调试代码（console.log、window.alert）
+	修复材质克隆bug
+
+sumo-web3d-3：
+	 实现车辆对象池化（Object Pooling）复用
+ 	优化 CPU 占用（移除渲染循环中的内存分配）
+	 优化数据处理循环（移除 Lodash 调用）
+ 	进阶优化：手动管理矩阵更新（节省 83% 矩阵计算）
+ 	控制器优化：pan-and-rotate-controls.ts移除 lodash
+ 	控制器优化：follow-controls.ts复用 Vector3
+	 热路径优化：sumo3d.ts用 Object.assign 替代 _.extend
+
+sumo-web3d-4：
+	优化UI界面
+
+sumo-web3d-5:
+	UI界面进一步优化，添加更多的功能
+
